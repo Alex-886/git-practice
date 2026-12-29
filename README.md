@@ -14,3 +14,6 @@ Git 与 GitHub 的练习仓库，用来验证日常开发流程。
 
 ## 分支练习
 这一行是在 feature/demo 分支上加的。
+
+## SSH 通道已启用
+本机推送走 `git@github.com`，使用 `id_rsa` 密钥，无需再输密码。
